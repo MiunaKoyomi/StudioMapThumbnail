@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EF1CD56A-33A3-4220-8A47-7C239DD7E3D1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>StudioMapThumbnail</RootNamespace>
+    <AssemblyName>KKS_StudioMapThumbnail</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;KKS</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE;KKS</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\Assembly-CSharp.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.UIModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\UnityEngine.UI.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\CharaStudio_Data\Managed\Unity.TextMeshPro.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="BepInEx"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\BepInEx\core\BepInEx.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>K:\KK\kk\Sunshine\Koikatsu Sunshine EX BetterRepack R12\BepInEx\core\0Harmony.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="KKSAPI"><HintPath>lib\KKSAPI.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="KKS_ExtensibleSaveFormat"><HintPath>lib\KKS_ExtensibleSaveFormat.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Plugin.cs" />
+    <Compile Include="KKSMapThumbnailGame.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="thumbnail\1-1.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.1-1.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\1f.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.1f.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\1ftoilet.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.1ftoilet.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\2-1.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.2-1.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\2-2.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.2-2.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\2f.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.2f.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\2ftoilet.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.2ftoilet.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\3-1.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.3-1.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\3f.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.3f.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\3ftoilet.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.3ftoilet.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\backyard.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.backyard.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\church.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.church.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\courtyard.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.courtyard.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\diningroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.diningroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\ground.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.ground.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\gymnasium.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.gymnasium.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\gymnasiumlive.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.gymnasiumlive.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\gymnasiumwarehouse.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.gymnasiumwarehouse.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\healthroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.healthroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\japanesestyleroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.japanesestyleroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\karaoke.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.karaoke.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\libraryroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.libraryroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\livestage_s.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.livestage_s.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\lockerroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.lockerroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\lockerroompeep.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.lockerroompeep.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\lovehotel.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.lovehotel.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\myroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.myroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\pool.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.pool.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\rooftop.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.rooftop.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\shawerroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.shawerroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\shawerroompeep.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.shawerroompeep.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\staffadultroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.staffadultroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\staffcomicresearchroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.staffcomicresearchroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\staffroom.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.staffroom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\toiletmale.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.toiletmale.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\toiletpeep.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.toiletpeep.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\train.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.train.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thumbnail\traincrowded.png">
+      <LogicalName>KKS_StudioMapThumbnail.thumbnail.traincrowded.png</LogicalName>
+    </EmbeddedResource>
+
+  </ItemGroup>
+  <Import Project="..\StudioMapThumbnail.Shared\StudioMapThumbnail.Shared.projitems" Label="Shared" />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

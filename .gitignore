@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+*.user
+*.suo
+*.user.dotSettings.user
+.vs/
+**/lib/*.dll
+!**/lib/.gitkeep
+*.pdb
+*.mdb
+_thumbs.fragment.xml

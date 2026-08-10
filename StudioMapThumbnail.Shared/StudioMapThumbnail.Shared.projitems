@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <MSBuildAllProjects>$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <SharedGUID>{B1C2D3E4-F5A6-7890-BCDE-F12345678901}</SharedGUID>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration">
+    <Import_RootNamespace>StudioMapThumbnail</Import_RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)Util\Log.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Util\CallUtil.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Util\UnityExtensions.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Util\MapListAccess.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Storage\PluginPaths.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Storage\CustomThumbStore.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Storage\FavoritesStore.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Storage\UiPanelState.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Core\IMapThumbnailGame.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Core\CameraCapture.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Core\ThumbnailWindowController.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)UI\SyncHighlight.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)UI\CollapsibleSideColumn.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)UI\FavoriteStarButton.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)UI\ThumbnailTitleStyle.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)UI\ThumbnailItem.cs" />
+  </ItemGroup>
+</Project>

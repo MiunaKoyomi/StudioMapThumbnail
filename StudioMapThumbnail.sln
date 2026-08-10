@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D954291E-1A9B-4a85-8BF7-4F1CA603A64E}") = "StudioMapThumbnail.Shared", "StudioMapThumbnail.Shared\StudioMapThumbnail.Shared.shproj", "{B1C2D3E4-F5A6-7890-BCDE-F12345678901}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KK_StudioMapThumbnail", "KK_StudioMapThumbnail\KK_StudioMapThumbnail.csproj", "{78FBE0FC-0B88-4F38-A9BF-15AAEEC7652A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KKS_StudioMapThumbnail", "KKS_StudioMapThumbnail\KKS_StudioMapThumbnail.csproj", "{EF1CD56A-33A3-4220-8A47-7C239DD7E3D1}"
+EndProject
+Global
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		StudioMapThumbnail.Shared\StudioMapThumbnail.Shared.projitems*{78fbe0fc-0b88-4f38-a9bf-15aaeec7652a}*SharedItemsImports = 4
+		StudioMapThumbnail.Shared\StudioMapThumbnail.Shared.projitems*{b1c2d3e4-f5a6-7890-bcde-f12345678901}*SharedItemsImports = 13
+		StudioMapThumbnail.Shared\StudioMapThumbnail.Shared.projitems*{ef1cd56a-33a3-4220-8a47-7c239dd7e3d1}*SharedItemsImports = 4
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{78FBE0FC-0B88-4F38-A9BF-15AAEEC7652A}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+		{78FBE0FC-0B88-4F38-A9BF-15AAEEC7652A}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+		{78FBE0FC-0B88-4F38-A9BF-15AAEEC7652A}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+		{78FBE0FC-0B88-4F38-A9BF-15AAEEC7652A}.Release|Any CPU.Build.0 = Release|AnyCPU
+		{EF1CD56A-33A3-4220-8A47-7C239DD7E3D1}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+		{EF1CD56A-33A3-4220-8A47-7C239DD7E3D1}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+		{EF1CD56A-33A3-4220-8A47-7C239DD7E3D1}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+		{EF1CD56A-33A3-4220-8A47-7C239DD7E3D1}.Release|Any CPU.Build.0 = Release|AnyCPU
+	EndGlobalSection
+EndGlobal

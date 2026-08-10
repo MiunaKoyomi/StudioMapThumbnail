@@ -1,7 +1,6 @@
 # StudioMapThumbnail — 键约定与扩展设计
 
-> 本文写在插件工程内（`KK-Plugins/StudioMapThumbnail/docs`），不写入 MindControl 工作区。  
-> 版本锚点：插件 **1.4.7** 行为；下文「自定义 Map 版本栏」为**待实现**方案。
+> 版本锚点：插件 **1.5.18** 行为；下文「自定义 Map 版本栏」为历史方案笔记（已砍掉实现）。
 
 ---
 
